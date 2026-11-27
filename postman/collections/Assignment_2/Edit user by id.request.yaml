@@ -1,0 +1,11 @@
+$kind: http-request
+url: http://localhost:3001/user/179546693067231
+method: PATCH
+body:
+  type: json
+  content: |-
+    {
+        "name":"Nada",
+        "age": "8"
+    }
+order: 1028039797381356

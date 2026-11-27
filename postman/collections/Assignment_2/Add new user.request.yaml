@@ -1,0 +1,12 @@
+$kind: http-request
+url: http://localhost:3001/user
+method: POST
+body:
+  type: json
+  content: |-
+    {
+        "name":"sara",
+        "age": "8",
+        "email":"sara@gmail.com"
+    }
+order: 1913529530498339

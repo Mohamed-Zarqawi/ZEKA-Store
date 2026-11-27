@@ -1,0 +1,7 @@
+$kind: http-request
+url: http://localhost:3001/user/1795724030092
+method: DELETE
+body:
+  type: json
+  content: ""
+order: 3559613947705650
